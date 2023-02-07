@@ -8,4 +8,4 @@
 
 # MAUI Known Issues
 
-1. Images in common MAUI resources, are not accessible by resource id in Android platform code [issue](https://github.com/dotnet/maui/issues/13151)
+1. Local and remote participant avatar image resource id is not found in android platform code [Maui repo issue](https://github.com/dotnet/maui/issues/13151)
