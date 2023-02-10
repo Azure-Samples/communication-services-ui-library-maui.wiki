@@ -5,5 +5,7 @@
 * Building the MyMauiApp for iOS platform may cause a run time error because it is unable to access the underlying framework file properly. 
 * When Windows machine is paired to MacOS and trying to build remotely to simulator / device will result in build errors. Windows machine is looking for frameworks in a location on the Mac machine that seems to be missing. 
 
+### Windows Known Issues
+* For error `Severity Code Description Project File Line Suppression State` enable long path support [follow](https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation?tabs=registry) or try cloning in shorter file path folder.
 
 
