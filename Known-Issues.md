@@ -7,5 +7,5 @@
 
 ### Windows Known Issues
 * For error `Severity Code Description Project File Line Suppression State` enable long path support [follow](https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation?tabs=registry) or try cloning in shorter file path folder.
-
+* Regarding the demo app error, please try shortening the file path, for example, to `C:\src\csuilib-maui\`. Then, clean and rebuild the project. This should help resolve the issue.
 
