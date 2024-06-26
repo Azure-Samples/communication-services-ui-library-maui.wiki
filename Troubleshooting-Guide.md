@@ -16,5 +16,20 @@ Then specify which version you want to use your project to use. You can set the 
 
 Reference - https://stackoverflow.com/questions/68958170/how-to-choose-a-particular-dotnet-core-sdk-when-publishing-dotnet-app#:~:text=You%20can%20set%20a%20common%20version%20to%20be,are%20not%20aware%29%20use%20-%20dotnet%20sdk%20check
 
+### Unable to create package spec for project for iOS Bindings
+
+When you run `./iOSFramework.sh -d` and it fails for some package not being there, please run `pod install --repo-update` in the iOS pods.
+Because it caches the previous versions and may not install the updated ones and may not download the updated framework, you have to delete all the **Framework** folders and then run `./iOSFramework.sh -d` for having a clean install. 
+
+### MAUI Android Binding Build Errors
+
+* Uninstall dotnet workloads for MAUI 
+* Uninstall dotnet from the system
+* Uninstall or remove Visual Studio 
+* Install Visual Studio
+* Install dotnet-8 (dotnet version that gets installed is dotnet-7 with latest visual studio)
+* Configure dotnet-8 globally for the project by running `dotnet new globaljson --sdk-version <installed sdk versions of .NET>`
+* Build each binding for Android separately 
+* Finally build the application
 
 
