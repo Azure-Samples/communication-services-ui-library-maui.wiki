@@ -40,3 +40,7 @@ iOS deployment on physical device might fail after a successful build at iOS bin
 Here is the guide on how to do so - https://learn.microsoft.com/en-us/previous-versions/xamarin/cross-platform/macios/apple-account-management?tabs=macos
 
 More resources on running on iOS devices or simulators - https://stackoverflow.com/questions/73021473/net-maui-unable-to-debug-ios-on-simulator-or-phone
+
+### MAUI related common issues
+
+Please follow [MAUI troubleshoot guide](https://learn.microsoft.com/en-us/dotnet/maui/troubleshooting?view=net-maui-8.0) to fix issues related to MAUI.
