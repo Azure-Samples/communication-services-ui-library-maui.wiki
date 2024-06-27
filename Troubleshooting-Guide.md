@@ -1,4 +1,4 @@
-## Development on Mac environment
+## Mac Troubleshoots
 
 ### Unable to create package spec for project
 
