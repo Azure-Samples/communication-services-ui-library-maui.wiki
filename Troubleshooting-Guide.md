@@ -33,3 +33,10 @@ Because it caches the previous versions and may not install the updated ones and
 * Finally build the application
 
 
+### Failed to run application on iOS device 
+
+iOS deployment on physical device might fail after a successful build at iOS binding and the MAUI application as well. That is because, MAUI requires apple development provisioning profile setup at the Visual Studio to run the application on an apple device. 
+
+Here is the guide on how to do so - https://learn.microsoft.com/en-us/previous-versions/xamarin/cross-platform/macios/apple-account-management?tabs=macos
+
+More resources on running on iOS devices or simulators - https://stackoverflow.com/questions/73021473/net-maui-unable-to-debug-ios-on-simulator-or-phone
