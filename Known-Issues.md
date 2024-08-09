@@ -9,3 +9,6 @@
 * For error `Severity Code Description Project File Line Suppression State`, `missing .flat`, `Could not find a part of the path` enable long path support [follow](https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation?tabs=registry) or try cloning in shorter file path folder.
 * Regarding the demo app error, please try shortening the file path, for example, to `C:\src\csuilib-maui\`. Then, clean and rebuild the project. This should help resolve the issue.
 
+### .NET MAUI Known issues
+* [Troubleshooting known issues](https://learn.microsoft.com/en-ca/dotnet/maui/troubleshooting?view=net-maui-8.0)
+
